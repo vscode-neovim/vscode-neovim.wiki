@@ -1,16 +1,17 @@
 ## Table of Contents
 
--   [Neovim configuration](#neovim-configuration)
-    -   [Invoking VSCode actions from neovim](#invoking-vscode-actions-from-neovim)
-        -   [Examples](#examples)
--   [Features](#features)
-    -   [Composite escape keys](#composite-escape-keys)
-    -   [Jumplist](#jumplist)
-    -   [Wildmenu completion](#wildmenu-completion)
-    -   [Multiple cursors](#multiple-cursors)
-    -   [Keyboard Quickfix](#keyboard-quickfix)
--   [Troubleshooting](#troubleshooting)
-    -   [Performance problems](#performance-problems)
+- [Table of Contents](#table-of-contents)
+- [Neovim configuration](#neovim-configuration)
+  - [Invoking VSCode actions from neovim](#invoking-vscode-actions-from-neovim)
+    - [Examples](#examples)
+- [Features](#features)
+  - [Composite escape keys](#composite-escape-keys)
+  - [Jumplist](#jumplist)
+  - [Wildmenu completion](#wildmenu-completion)
+  - [Multiple cursors](#multiple-cursors)
+  - [Keyboard Quickfix](#keyboard-quickfix)
+- [Troubleshooting](#troubleshooting)
+  - [Performance problems](#performance-problems)
 
 ## Neovim configuration
 
