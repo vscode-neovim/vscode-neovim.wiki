@@ -2,3 +2,4 @@
 
 -   [Home](./Home)
 -   [Plugins](./Plugins)
+-   [Settings](./Settings)
