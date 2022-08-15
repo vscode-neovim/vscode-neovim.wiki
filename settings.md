@@ -1,4 +1,4 @@
-# Plugin settings
+# Settings
 
 Most plugin settings can be configured in the settings UI.  
 This page documents some additional settings for further customization.
