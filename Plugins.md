@@ -80,5 +80,5 @@ omap gc  <Plug>VSCodeCommentary
 nmap gcc <Plug>VSCodeCommentaryLine
 ```
 
-Similar to vim-commentary, gcc is comment line (accept count), use gc with motion/in visual mode. `VSCodeCommentary` is
-just a simple function which calls `editor.action.commentLine`.
+Similar to vim-commentary, gcc is comment line (accept count), e.g., entering `10gcc` comments the next 10 lines. Use gc with motion/in visual mode. `VSCodeCommentary` is
+just a simple function which calls `editor.action.commentLine`. Thus, these commands will also work to uncomment lines.
