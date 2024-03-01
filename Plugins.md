@@ -48,23 +48,15 @@ According to this thread https://github.com/vscode-neovim/vscode-neovim/issues/1
 takes the `<number>` out of `<number>w` or `<number>f{char}` by highlighting all possible choices and allowing you to
 press one key to jump directly to the target.
 
-The problem with this plugin is that it replaces your text with markers and then restores them back. It may work for Vim
+~~The problem with this plugin is that it replaces your text with markers and then restores them back. It may work for Vim
 but for VS Code it leads to broken text and many errors reported while you're jumping. For this reason @asvetliakov
 created the special [vim-easymotion fork](https://github.com/asvetliakov/vim-easymotion). This version of the plugin
-doesn't touch your text and instead uses VS Code's text decorations.
+doesn't touch your text and instead uses VS Code's text decorations.~~
 
-Just add his fork to your vim-plug block or your favorite vim plugin installer and delete the original EasyMotion
-plugin.
+**UPDATE 3/1/2024** It appears the original `easymotion/vim-easymotion` plugin that is no longer in maintenance mode, 
+now works. Additionally, **overwin** motions now work, as demonstrated: 
 
-```vim
-Plug 'asvetliakov/vim-easymotion'
-```
-
-There are a few known limitations:
-
--   _overwin_ motions won't work because windows in VS Code are different from those in Neovim
-
-Happy jumping!
+![VSCode Easymotion](https://github.com/vscode-neovim/vscode-neovim/assets/58367364/8bf27900-7857-4a5a-a361-d6d7c8bc5416)
 
 ## vim-commentary
 
