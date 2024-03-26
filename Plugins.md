@@ -1,11 +1,31 @@
 ## Table of Contents
 
 - [Table of Contents](#table-of-contents)
+- [Plugin management with Lazy](#Lazy-plugin-management)
 - [quick-scope](#quick-scope)
 - [vim-sandwich](#vim-sandwich)
   - [Related issues](#related-issues)
 - [vim-easymotion](#vim-easymotion)
 - [vim-commentary](#vim-commentary)
+
+## Lazy plugin management
+If you use [lazy.nvim](https://github.com/folke/lazy.nvim?tab=readme-ov-file#%EF%B8%8F-configuration) as your plugin manager, you can split your plugins based on when they should be loaded like so:
+```
+require("lazy").setup({
+	{ import = "user.plugins_notvscode", cond = (function() return not vim.g.vscode end) },
+	{ import = "user.plugins_always",    cond = true },
+	{ import = "user.plugins_vscode",    cond = (function() return vim.g.vscode end) },
+})
+```
+Each of those directors can contain any number of [specs](https://github.com/folke/lazy.nvim?tab=readme-ov-file#-plugin-spec), for example my `plugins_always contains just one file `other.lua`:
+```
+return {
+	{ 'tpope/vim-repeat', },
+	{ 'tpope/vim-surround', },
+}
+```
+
+
 
 ## quick-scope
 
