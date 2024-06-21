@@ -17,7 +17,7 @@ require("lazy").setup({
 	{ import = "user.plugins_vscode",    cond = (function() return vim.g.vscode end) },
 })
 ```
-Each of those directors can contain any number of [specs](https://github.com/folke/lazy.nvim?tab=readme-ov-file#-plugin-spec), for example my `plugins_always contains just one file `other.lua`:
+Each of those directories can contain any number of [specs](https://github.com/folke/lazy.nvim?tab=readme-ov-file#-plugin-spec), for example my `plugins_always contains just one file `other.lua`:
 ```
 return {
 	{ 'tpope/vim-repeat', },
